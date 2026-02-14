@@ -1,0 +1,81 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest
+.pytest_cache/
+.cache/
+.coverage
+coverage.xml
+
+# mypy
+.mypy_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Logs and runtime data
+log/
+store/
+*.log
+
+# FIX artifacts
+FIX*.log
+*.body
+*.header
+*.seqnums
+*.session
+
+# Local config
+*.local
+.env.local
+
+# Byte-compiled / optimized
+*.pyo
+*.pyd
+
+# Misc
+*.swp
+*.bak
+
+# pytest cache
+htmlcov/
+
+# Lockfiles
+uv.lock
+
+# Readme, config samples (keep sample but ignore actual configs)
+quickfix.cfg
+
+# Ignore virtualenv created by some tools
+.venv/
+
+# Allow the sample config and README
+!quickfix.cfg.sample
+!README.md
+

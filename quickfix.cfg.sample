@@ -1,0 +1,23 @@
+[DEFAULT]
+ConnectionType=initiator
+ReconnectInterval=60
+HeartBtInt=30
+FileStorePath=store
+FileLogPath=log
+StartTime=00:00:00
+EndTime=00:00:00
+UseDataDictionary=Y
+DataDictionary=/Users/fran/code/python/fxalltrading/FIX44.xml
+
+[SESSION]
+BeginString=FIX.4.4
+SenderCompID=SENDER
+TargetCompID=TARGET
+SocketConnectHost=127.0.0.1
+SocketConnectPort=9878
+
+# Notes:
+# - Replace SENDER and TARGET with your local SenderCompID and the counterparty's TargetCompID.
+# - Adjust SocketConnectHost/Port to your counterparty or test acceptor.
+# - Provide the FIX44.xml data dictionary if your setup requires it (path in DataDictionary).
+
